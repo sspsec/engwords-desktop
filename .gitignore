@@ -1,0 +1,22 @@
+# 运行数据与自动备份（绝不提交个人学习记录）
+data/
+backup/
+*.db
+*.db-wal
+*.db-shm
+
+# 构建产物与依赖
+node_modules/
+frontend/dist/
+macos/.build/
+macos/dist/
+dist/
+build/
+*.spec
+desktop_main.py
+
+# 系统与缓存文件
+__pycache__/
+*.pyc
+.DS_Store
+.env
